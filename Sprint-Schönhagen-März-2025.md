@@ -1,6 +1,6 @@
 Hier die aktuellen Themen:
 
-* Auf dem Sprint eine 3.9.2 bauen, die den alten Controller rauswirft
+* Auf dem Sprint eine 3.9.2 bauen, die den alten Auftrags-Controller rauswirft
 * DB-upgrade skript um alle Anmeldungen auf das design 4.0 umzustellen mit einmaligem Rückstellen, als Vorbereitung auf die 4.0
 * Ab der 3.9.2 nur noch neue Templates pflegen
 * 4.0 Release nur als "Rausschmiss" der alten Templates und aufräumen
