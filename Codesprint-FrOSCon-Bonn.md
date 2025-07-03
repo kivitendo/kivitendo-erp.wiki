@@ -4,3 +4,4 @@
 * Lizenzen sortieren/anzeigen?
 * Proforma Nummernkreis?
 * Zeilensumme in orderitems
+* ZUGFeRD Import überarbeiten
