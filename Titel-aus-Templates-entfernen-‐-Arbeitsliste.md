@@ -1,3 +1,5 @@
+Siehe: https://github.com/kivitendo/kivitendo-erp/pull/669#issuecomment-3602211532
+
 `$ grep -r "<h1>\[%" |sort`
 ```
          admin/adminlogin.html:  <h1>[% LxERP.t8('kivitendo v#1 administration', version) %]</h1>
