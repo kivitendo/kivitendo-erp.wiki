@@ -37,7 +37,7 @@ Siehe: https://github.com/kivitendo/kivitendo-erp/pull/669#issuecomment-36022115
          dbupgrade/tax_constraints.html:<h1>[% 'Inconsistency in database' | $T8 %]</h1>
          dbupgrade/taxkey_update.html:<h1>[% 'taxkey 0 is already allocated.' | $T8 %]</h1>
          dbupgrade/warehouse_form.html:<h1>[% 'Warehouse Migration' | $T8 %]</h1>
-         delivery_order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.order.number -%]</span></h1>
+cem WIP  delivery_order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.order.number -%]</span></h1>
          generic/calculate_qty.html:<!-- <h1>[% #title %]</h1> --><!-- PENDENT: wieso wurde das entfernt? Braucht es hier keinen Titel? -->
          gl/search.html:<h1>[% 'Journal' | $T8 %]</h1>
          ic/confirm_price_update.html:<h1>[% 'Update Prices' | $T8 %]</h1>
@@ -45,11 +45,11 @@ Siehe: https://github.com/kivitendo/kivitendo-erp/pull/669#issuecomment-36022115
          letter/load_drafts.html:<h1>[% 'Load letter draft' | $T8 %]</h1>
          login_screen/user_login.html:<h1>[% LxERP.t8('kivitendo v#1', version) %]</h1>
          oe/edit_periodic_invoices_config.html:  <h1>[% title %]</h1>
-cem WIP  order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[% SELF.order.number %]</span></h1>
+cem DONE order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[% SELF.order.number %]</span></h1>
          part/form.html:<h1>[% FORM.title %] [% IF SELF.part.id %]: [% HTML.escape(SELF.part.displayable_name) %][% END %]</h1>
          rc/step1.html:<h1>[% 'Reconciliation' | $T8 %]</h1>
          rc/step2.html:<h1>[% accno | html %]--[% account | html %]</h1>
-         reclamation/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.reclamation.record_number -%]</span></h1>
+cem WIP  reclamation/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.reclamation.record_number -%]</span></h1>
          reconciliation/search.html:<h1>[% 'Reconciliation with bank' | $T8 %]</h1>
          report_generator/chart_report.html:<h1>[% TITLE %]</h1>
          report_generator/html_report.html:<h1>[% TITLE %]</h1>
@@ -62,5 +62,4 @@ cem WIP  order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[% SELF.ord
          ustva/config_step2.html:<h1>[% 'Tax Office Preferences' | $T8 %]</h1>
          wh/journal_filter.html:<h1>[% 'Report about warehouse transactions' | $T8 %]</h1>
          wh/report_filter.html:<h1>[% 'Report about warehouse contents' | $T8 %]</h1>
-
 ```
