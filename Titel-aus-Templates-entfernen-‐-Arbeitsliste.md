@@ -37,7 +37,7 @@ Siehe: https://github.com/kivitendo/kivitendo-erp/pull/669#issuecomment-36022115
          dbupgrade/tax_constraints.html:<h1>[% 'Inconsistency in database' | $T8 %]</h1>
          dbupgrade/taxkey_update.html:<h1>[% 'taxkey 0 is already allocated.' | $T8 %]</h1>
          dbupgrade/warehouse_form.html:<h1>[% 'Warehouse Migration' | $T8 %]</h1>
-cem WIP  delivery_order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.order.number -%]</span></h1>
+cem DONE delivery_order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.order.number -%]</span></h1>
          generic/calculate_qty.html:<!-- <h1>[% #title %]</h1> --><!-- PENDENT: wieso wurde das entfernt? Braucht es hier keinen Titel? -->
          gl/search.html:<h1>[% 'Journal' | $T8 %]</h1>
          ic/confirm_price_update.html:<h1>[% 'Update Prices' | $T8 %]</h1>
