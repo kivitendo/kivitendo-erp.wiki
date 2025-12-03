@@ -49,7 +49,7 @@ cem DONE order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[% SELF.ord
          part/form.html:<h1>[% FORM.title %] [% IF SELF.part.id %]: [% HTML.escape(SELF.part.displayable_name) %][% END %]</h1>
          rc/step1.html:<h1>[% 'Reconciliation' | $T8 %]</h1>
          rc/step2.html:<h1>[% accno | html %]--[% account | html %]</h1>
-cem WIP  reclamation/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.reclamation.record_number -%]</span></h1>
+cem DONE reclamation/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.reclamation.record_number -%]</span></h1>
          reconciliation/search.html:<h1>[% 'Reconciliation with bank' | $T8 %]</h1>
          report_generator/chart_report.html:<h1>[% TITLE %]</h1>
          report_generator/html_report.html:<h1>[% TITLE %]</h1>
