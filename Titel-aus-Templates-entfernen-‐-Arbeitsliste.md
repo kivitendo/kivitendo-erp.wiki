@@ -64,4 +64,4 @@ cem DONE reclamation/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- S
          wh/report_filter.html:<h1>[% 'Report about warehouse contents' | $T8 %]</h1>
 ```
 
-* Separates Layout, kann so bestehen bleiben
+\* Separates Layout, kann so bestehen bleiben
