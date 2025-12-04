@@ -3,7 +3,7 @@ Siehe: https://github.com/kivitendo/kivitendo-erp/pull/669#issuecomment-36022115
 `$ grep -r "<h1>\[%" |sort`
 ```
 cem *    admin/adminlogin.html:  <h1>[% LxERP.t8('kivitendo v#1 administration', version) %]</h1>
-cem WIP  admin/dbadmin.html:<h1>[% LxERP.t8("Database login (#1)", title) %]</h1>
+cem *    admin/dbadmin.html:<h1>[% LxERP.t8("Database login (#1)", title) %]</h1>
          am/add_unit.html:<h1>[% 'Add unit' | $T8 %]</h1>
          am/edit_tax.html:<h1>[% 'Tax-O-Matic' | $T8 %] [% title %]</h1>
          am/edit_warehouse.html:<h1>[% IF id %][% 'Edit Warehouse' | $T8 %][% ELSE %][% 'Add Warehouse' | $T8 %][% END %]</h1>
