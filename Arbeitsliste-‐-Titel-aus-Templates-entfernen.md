@@ -16,8 +16,8 @@ cem DONE ct/search_contact.html:<h1>[% 'Contacts' | $T8 %]</h1>
 cem DONE custom_data_export_designer/edit.html:<h1>[% FORM.title %] — [% LxERP.t8("Step #1/#2", 1, 2) %] — [% LxERP.t8("Basic Data") %]</h1>
 cem DONE custom_data_export_designer/edit_parameters.html:<h1>[% FORM.title %] — [% LxERP.t8("Step #1/#2", 2, 2) %] — [% LxERP.t8("Query parameters") %]</h1>
 cem DONE customer_vendor/form.html:<h1>[% FORM.title %] [% IF SELF.cv.id %] - [% HTML.escape(SELF.cv.displayable_name) %][% END %]</h1>
-cem WIP  datev/export_bewegungsdaten.html:<h1>[% 'DATEV - Export Assistent' | $T8 %]</h1>
-cem WIP  datev/export.html:<h1>[% 'DATEV - Export Assistent' | $T8 %]</h1>
+cem DONE datev/export_bewegungsdaten.html:<h1>[% 'DATEV - Export Assistent' | $T8 %]</h1>
+cem DONE datev/export.html:<h1>[% 'DATEV - Export Assistent' | $T8 %]</h1>
          dbupgrade/acc_trans_constraints.html:<h1>[% 'Invalid transactions' | $T8 %]</h1>
          dbupgrade/add_file_version_form.html:  <h1>[% 'Missing Files' | $T8 %]</h1>
          dbupgrade/auth/clients.html:<h1>[% LxERP.t8("Introduction of clients") %]</h1>
