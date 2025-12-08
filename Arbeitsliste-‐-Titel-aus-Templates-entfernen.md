@@ -9,8 +9,8 @@ cem DONE am/edit_tax.html:<h1>[% 'Tax-O-Matic' | $T8 %] [% title %]</h1>
 cem DONE am/edit_warehouse.html:<h1>[% IF id %][% 'Edit Warehouse' | $T8 %][% ELSE %][% 'Add Warehouse' | $T8 %][% END %]</h1>
 cem DONE bank_transactions/search.html:<h1>[% 'Search bank transactions' | $T8 %]</h1>
 cem WIP* bp/search.html:<h1>[% 'Print' | $T8 %] [% label.$type.title %]</h1>
-         chart/report_configuration_overview.html:<h1>[% LxERP.t8("Chart configuration overview regarding reports") %]</h1>
-         common/search_history.html:<h1>[% 'history search engine' | $T8 %]</h1>
+cem WIP  chart/report_configuration_overview.html:<h1>[% LxERP.t8("Chart configuration overview regarding reports") %]</h1>
+cem WIP  common/search_history.html:<h1>[% 'history search engine' | $T8 %]</h1>
 cem DONE cp/form_header.html:<h1>[% is_receipt ? LxERP.t8('Receipt') : LxERP.t8('Payment') %]</h1>
 cem DONE ct/search_contact.html:<h1>[% 'Contacts' | $T8 %]</h1>
          custom_data_export_designer/edit.html:<h1>[% FORM.title %] — [% LxERP.t8("Step #1/#2", 1, 2) %] — [% LxERP.t8("Basic Data") %]</h1>
