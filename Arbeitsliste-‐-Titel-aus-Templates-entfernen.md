@@ -18,25 +18,25 @@ cem DONE custom_data_export_designer/edit_parameters.html:<h1>[% FORM.title %] â
 cem DONE customer_vendor/form.html:<h1>[% FORM.title %] [% IF SELF.cv.id %] - [% HTML.escape(SELF.cv.displayable_name) %][% END %]</h1>
 cem DONE datev/export_bewegungsdaten.html:<h1>[% 'DATEV - Export Assistent' | $T8 %]</h1>
 cem DONE datev/export.html:<h1>[% 'DATEV - Export Assistent' | $T8 %]</h1>
-         dbupgrade/acc_trans_constraints.html:<h1>[% 'Invalid transactions' | $T8 %]</h1>
-         dbupgrade/add_file_version_form.html:  <h1>[% 'Missing Files' | $T8 %]</h1>
-         dbupgrade/auth/clients.html:<h1>[% LxERP.t8("Introduction of clients") %]</h1>
-         dbupgrade/auth/clients_webdav.html:<h1>[% LxERP.t8("Introduction of clients") %] -- [% LxERP.t8("Handling of WebDAV") %]</h1>
-         dbupgrade/contacts_convert_cp_birthday_to_date_form.html:<h1>[% LxERP.t8('Conversion of "birthday" contact person attribute') %]</h1>
-         dbupgrade/cp_greeting_update_form.html:<h1>[% 'cp_greeting to cp_gender migration' | $T8 %]</h1>
-         dbupgrade/default_bin_parts.html:<h1>[% '<b>Default Bins Migration !READ CAREFULLY!</b>' | $T8 %]</h1>
-         dbupgrade/default_bin_parts_no_warehouse.html:<h1>[% '<b>Default Bins Migration !READ CAREFULLY!</b>' | $T8 %]</h1>
-         dbupgrade/erzeugnisnummern.html:<h1>[% 'Double partnumbers' | $T8 %]</h1>
-         dbupgrade/header.html:<h1>[% 'Dataset upgrade' | $T8 %] ([% HTML.escape(dbname) %])</h1>
-         dbupgrade/no_default_currency.html:<h1>[% 'No default currency' | $T8 %]</h1>
-         dbupgrade/orphaned_currencies.html:<h1>[% 'Orphaned currencies' | $T8 %]</h1>
-         dbupgrade/show_partlist.html:<h1>[% 'Show parts' | $T8 %]</h1>
-         dbupgrade/SKR04_3804_already_exists.html:<h1>[% 'Update SKR04: new tax account 3804 (19%)' | $T8 %]</h1>
-         dbupgrade/SKR04_3804_update.html:<h1>[% 'Update SKR04: new tax account 3804 (19%)' | $T8 %]</h1>
-         dbupgrade/steuerfilterung.html:<h1>[% 'New filter for tax accounts' | $T8 %]</h1>
-         dbupgrade/tax_constraints.html:<h1>[% 'Inconsistency in database' | $T8 %]</h1>
-         dbupgrade/taxkey_update.html:<h1>[% 'taxkey 0 is already allocated.' | $T8 %]</h1>
-         dbupgrade/warehouse_form.html:<h1>[% 'Warehouse Migration' | $T8 %]</h1>
+cem WIP  dbupgrade/acc_trans_constraints.html:<h1>[% 'Invalid transactions' | $T8 %]</h1>
+cem WIP  dbupgrade/add_file_version_form.html:  <h1>[% 'Missing Files' | $T8 %]</h1>
+cem WIP  dbupgrade/auth/clients.html:<h1>[% LxERP.t8("Introduction of clients") %]</h1>
+cem WIP  dbupgrade/auth/clients_webdav.html:<h1>[% LxERP.t8("Introduction of clients") %] -- [% LxERP.t8("Handling of WebDAV") %]</h1>
+cem WIP  dbupgrade/contacts_convert_cp_birthday_to_date_form.html:<h1>[% LxERP.t8('Conversion of "birthday" contact person attribute') %]</h1>
+cem WIP  dbupgrade/cp_greeting_update_form.html:<h1>[% 'cp_greeting to cp_gender migration' | $T8 %]</h1>
+cem WIP  dbupgrade/default_bin_parts.html:<h1>[% '<b>Default Bins Migration !READ CAREFULLY!</b>' | $T8 %]</h1>
+cem WIP  dbupgrade/default_bin_parts_no_warehouse.html:<h1>[% '<b>Default Bins Migration !READ CAREFULLY!</b>' | $T8 %]</h1>
+cem WIP  dbupgrade/erzeugnisnummern.html:<h1>[% 'Double partnumbers' | $T8 %]</h1>
+cem WIP  dbupgrade/header.html:<h1>[% 'Dataset upgrade' | $T8 %] ([% HTML.escape(dbname) %])</h1>
+cem WIP  dbupgrade/no_default_currency.html:<h1>[% 'No default currency' | $T8 %]</h1>
+cem WIP  dbupgrade/orphaned_currencies.html:<h1>[% 'Orphaned currencies' | $T8 %]</h1>
+cem WIP  dbupgrade/show_partlist.html:<h1>[% 'Show parts' | $T8 %]</h1>
+cem WIP  dbupgrade/SKR04_3804_already_exists.html:<h1>[% 'Update SKR04: new tax account 3804 (19%)' | $T8 %]</h1>
+cem WIP  dbupgrade/SKR04_3804_update.html:<h1>[% 'Update SKR04: new tax account 3804 (19%)' | $T8 %]</h1>
+cem WIP  dbupgrade/steuerfilterung.html:<h1>[% 'New filter for tax accounts' | $T8 %]</h1>
+cem WIP  dbupgrade/tax_constraints.html:<h1>[% 'Inconsistency in database' | $T8 %]</h1>
+cem WIP  dbupgrade/taxkey_update.html:<h1>[% 'taxkey 0 is already allocated.' | $T8 %]</h1>
+cem WIP  dbupgrade/warehouse_form.html:<h1>[% 'Warehouse Migration' | $T8 %]</h1>
 cem DONE delivery_order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.order.number -%]</span></h1>
          generic/calculate_qty.html:<!-- <h1>[% #title %]</h1> --><!-- PENDENT: wieso wurde das entfernt? Braucht es hier keinen Titel? -->
          gl/search.html:<h1>[% 'Journal' | $T8 %]</h1>
