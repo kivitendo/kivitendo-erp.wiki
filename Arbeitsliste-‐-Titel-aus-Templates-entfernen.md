@@ -13,9 +13,9 @@ cem DONE chart/report_configuration_overview.html:<h1>[% LxERP.t8("Chart configu
 cem DONE common/search_history.html:<h1>[% 'history search engine' | $T8 %]</h1>
 cem DONE cp/form_header.html:<h1>[% is_receipt ? LxERP.t8('Receipt') : LxERP.t8('Payment') %]</h1>
 cem DONE ct/search_contact.html:<h1>[% 'Contacts' | $T8 %]</h1>
-cem WIP  custom_data_export_designer/edit.html:<h1>[% FORM.title %] — [% LxERP.t8("Step #1/#2", 1, 2) %] — [% LxERP.t8("Basic Data") %]</h1>
-cem WIP  custom_data_export_designer/edit_parameters.html:<h1>[% FORM.title %] — [% LxERP.t8("Step #1/#2", 2, 2) %] — [% LxERP.t8("Query parameters") %]</h1>
-cem WIP  customer_vendor/form.html:<h1>[% FORM.title %] [% IF SELF.cv.id %] - [% HTML.escape(SELF.cv.displayable_name) %][% END %]</h1>
+cem DONE custom_data_export_designer/edit.html:<h1>[% FORM.title %] — [% LxERP.t8("Step #1/#2", 1, 2) %] — [% LxERP.t8("Basic Data") %]</h1>
+cem DONE custom_data_export_designer/edit_parameters.html:<h1>[% FORM.title %] — [% LxERP.t8("Step #1/#2", 2, 2) %] — [% LxERP.t8("Query parameters") %]</h1>
+cem DONE customer_vendor/form.html:<h1>[% FORM.title %] [% IF SELF.cv.id %] - [% HTML.escape(SELF.cv.displayable_name) %][% END %]</h1>
          datev/export_bewegungsdaten.html:<h1>[% 'DATEV - Export Assistent' | $T8 %]</h1>
          datev/export.html:<h1>[% 'DATEV - Export Assistent' | $T8 %]</h1>
          dbupgrade/acc_trans_constraints.html:<h1>[% 'Invalid transactions' | $T8 %]</h1>
