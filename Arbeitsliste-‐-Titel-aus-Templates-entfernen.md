@@ -11,8 +11,8 @@ cem DONE bank_transactions/search.html:<h1>[% 'Search bank transactions' | $T8 %
 cem WIP  bp/search.html:<h1>[% 'Print' | $T8 %] [% label.$type.title %]</h1>
          chart/report_configuration_overview.html:<h1>[% LxERP.t8("Chart configuration overview regarding reports") %]</h1>
          common/search_history.html:<h1>[% 'history search engine' | $T8 %]</h1>
-         cp/form_header.html:<h1>[% is_receipt ? LxERP.t8('Receipt') : LxERP.t8('Payment') %]</h1>
-         ct/search_contact.html:<h1>[% 'Contacts' | $T8 %]</h1>
+cem WIP  cp/form_header.html:<h1>[% is_receipt ? LxERP.t8('Receipt') : LxERP.t8('Payment') %]</h1>
+cem WIP  ct/search_contact.html:<h1>[% 'Contacts' | $T8 %]</h1>
          custom_data_export_designer/edit.html:<h1>[% FORM.title %] — [% LxERP.t8("Step #1/#2", 1, 2) %] — [% LxERP.t8("Basic Data") %]</h1>
          custom_data_export_designer/edit_parameters.html:<h1>[% FORM.title %] — [% LxERP.t8("Step #1/#2", 2, 2) %] — [% LxERP.t8("Query parameters") %]</h1>
          customer_vendor/form.html:<h1>[% FORM.title %] [% IF SELF.cv.id %] - [% HTML.escape(SELF.cv.displayable_name) %][% END %]</h1>
