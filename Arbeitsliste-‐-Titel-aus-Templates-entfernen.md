@@ -39,12 +39,12 @@ cem DONE dbupgrade/taxkey_update.html:<h1>[% 'taxkey 0 is already allocated.' | 
 cem DONE dbupgrade/warehouse_form.html:<h1>[% 'Warehouse Migration' | $T8 %]</h1>
 cem DONE delivery_order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.order.number -%]</span></h1>
          generic/calculate_qty.html:<!-- <h1>[% #title %]</h1> --><!-- PENDENT: wieso wurde das entfernt? Braucht es hier keinen Titel? -->
-         gl/search.html:<h1>[% 'Journal' | $T8 %]</h1>
-         ic/confirm_price_update.html:<h1>[% 'Update Prices' | $T8 %]</h1>
-         ic/search_update_prices.html:<h1>[% 'Update prices' | $T8 %]</h1>
-         letter/load_drafts.html:<h1>[% 'Load letter draft' | $T8 %]</h1>
-         login_screen/user_login.html:<h1>[% LxERP.t8('kivitendo v#1', version) %]</h1>
-         oe/edit_periodic_invoices_config.html:  <h1>[% title %]</h1>
+cem WIP  gl/search.html:<h1>[% 'Journal' | $T8 %]</h1>
+cem WIP  ic/confirm_price_update.html:<h1>[% 'Update Prices' | $T8 %]</h1>
+cem WIP  ic/search_update_prices.html:<h1>[% 'Update prices' | $T8 %]</h1>
+cem WIP  letter/load_drafts.html:<h1>[% 'Load letter draft' | $T8 %]</h1>
+cem WIP  login_screen/user_login.html:<h1>[% LxERP.t8('kivitendo v#1', version) %]</h1>
+cem WIP  oe/edit_periodic_invoices_config.html:  <h1>[% title %]</h1>
 cem DONE order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[% SELF.order.number %]</span></h1>
          part/form.html:<h1>[% FORM.title %] [% IF SELF.part.id %]: [% HTML.escape(SELF.part.displayable_name) %][% END %]</h1>
          rc/step1.html:<h1>[% 'Reconciliation' | $T8 %]</h1>
