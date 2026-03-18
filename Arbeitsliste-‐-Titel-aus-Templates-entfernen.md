@@ -55,13 +55,13 @@ niklas DONE report_generator/chart_report.html:<h1>[% TITLE %]</h1>
 niklas DONE report_generator/html_report.html:<h1>[% TITLE %]</h1>
 niklas DONE rp/html_report_susa.html:<h1>[% 'Summen- und Saldenliste' | $T8 %] [% template_fromto %]</h1>
 niklas ist toter Code (separater PR entfernt dies) rp/tax_report.html:<h1>[% title %] [% SET tax_report__accno_title = accno _ '_description' %][% GET $tax_report__accno_title %]</h1>
-         sepa/bank_transfer_edit.html:<h1>[% title %]: [% HTML.escape(export.ids.join(', ')) %]</h1>
-         shop_order/list.html:<h1>[% title %] &nbsp; <small>[% 'Number of data sets' | $T8 %]: [% SHOPORDERS.size %]</small></h1>
-         todo/show_todo_list.html:<h1>[% 'Your TODO list' | $T8 %]</h1>
-         ustva/config_step1.html:<h1>[% 'Tax Office Preferences' | $T8 %]</h1>
-         ustva/config_step2.html:<h1>[% 'Tax Office Preferences' | $T8 %]</h1>
-         wh/journal_filter.html:<h1>[% 'Report about warehouse transactions' | $T8 %]</h1>
-         wh/report_filter.html:<h1>[% 'Report about warehouse contents' | $T8 %]</h1>
+niklas DONE sepa/bank_transfer_edit.html:<h1>[% title %]: [% HTML.escape(export.ids.join(', ')) %]</h1>
+niklas DONE shop_order/list.html:<h1>[% title %] &nbsp; <small>[% 'Number of data sets' | $T8 %]: [% SHOPORDERS.size %]</small></h1>
+niklas DONE todo/show_todo_list.html:<h1>[% 'Your TODO list' | $T8 %]</h1>
+niklas DONE ustva/config_step1.html:<h1>[% 'Tax Office Preferences' | $T8 %]</h1>
+niklas DONE ustva/config_step2.html:<h1>[% 'Tax Office Preferences' | $T8 %]</h1>
+niklas DONE wh/journal_filter.html:<h1>[% 'Report about warehouse transactions' | $T8 %]</h1>
+niklas DONE wh/report_filter.html:<h1>[% 'Report about warehouse contents' | $T8 %]</h1>
 ```
 
 \* Separates Layout, kann so bestehen bleiben
