@@ -46,15 +46,15 @@ cem DONE letter/load_drafts.html:<h1>[% 'Load letter draft' | $T8 %]</h1>
 cem *    login_screen/user_login.html:<h1>[% LxERP.t8('kivitendo v#1', version) %]</h1>
 cem WIP  oe/edit_periodic_invoices_config.html:  <h1>[% title %]</h1>
 cem DONE order/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[% SELF.order.number %]</span></h1>
-         part/form.html:<h1>[% FORM.title %] [% IF SELF.part.id %]: [% HTML.escape(SELF.part.displayable_name) %][% END %]</h1>
-         rc/step1.html:<h1>[% 'Reconciliation' | $T8 %]</h1>
-         rc/step2.html:<h1>[% accno | html %]--[% account | html %]</h1>
+niklas DONE part/form.html:<h1>[% FORM.title %] [% IF SELF.part.id %]: [% HTML.escape(SELF.part.displayable_name) %][% END %]</h1>
+niklas DONE rc/step1.html:<h1>[% 'Reconciliation' | $T8 %]</h1>
+niklas DONE rc/step2.html:<h1>[% accno | html %]--[% account | html %]</h1>
 cem DONE reclamation/form.html:<h1>[% FORM.title %] <span id='nr_in_title'>[%- SELF.reclamation.record_number -%]</span></h1>
-         reconciliation/search.html:<h1>[% 'Reconciliation with bank' | $T8 %]</h1>
-         report_generator/chart_report.html:<h1>[% TITLE %]</h1>
-         report_generator/html_report.html:<h1>[% TITLE %]</h1>
-         rp/html_report_susa.html:<h1>[% 'Summen- und Saldenliste' | $T8 %] [% template_fromto %]</h1>
-         rp/tax_report.html:<h1>[% title %] [% SET tax_report__accno_title = accno _ '_description' %][% GET $tax_report__accno_title %]</h1>
+niklas DONE reconciliation/search.html:<h1>[% 'Reconciliation with bank' | $T8 %]</h1>
+niklas DONE report_generator/chart_report.html:<h1>[% TITLE %]</h1>
+niklas DONE report_generator/html_report.html:<h1>[% TITLE %]</h1>
+niklas DONE rp/html_report_susa.html:<h1>[% 'Summen- und Saldenliste' | $T8 %] [% template_fromto %]</h1>
+niklas ist toter Code (separater PR entfernt dies) rp/tax_report.html:<h1>[% title %] [% SET tax_report__accno_title = accno _ '_description' %][% GET $tax_report__accno_title %]</h1>
          sepa/bank_transfer_edit.html:<h1>[% title %]: [% HTML.escape(export.ids.join(', ')) %]</h1>
          shop_order/list.html:<h1>[% title %] &nbsp; <small>[% 'Number of data sets' | $T8 %]: [% SHOPORDERS.size %]</small></h1>
          todo/show_todo_list.html:<h1>[% 'Your TODO list' | $T8 %]</h1>
