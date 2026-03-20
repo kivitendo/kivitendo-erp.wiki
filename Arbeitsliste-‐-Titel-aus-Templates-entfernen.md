@@ -64,10 +64,10 @@ niklas DONE wh/journal_filter.html:<h1>[% 'Report about warehouse transactions' 
 niklas DONE wh/report_filter.html:<h1>[% 'Report about warehouse contents' | $T8 %]</h1>
 
 Schwung 2 (evtl. durch Rebase dazu gekommen):
-         templates/design40_webpages/dbupgrade/default_bin_parts.html:<h1>[% '<b>Default Bins Migration !READ CAREFULLY!</b>' | $T8 %]</h1>
-         templates/design40_webpages/dbupgrade/erzeugnisnummern.html:<h1>[% 'Double partnumbers' | $T8 %]</h1>
-         templates/design40_webpages/letter/load_drafts.html:<h1>[% 'Load letter draft' | $T8 %]</h1>
-         templates/design40_webpages/oe/edit_periodic_invoices_config.html:  <h1>[% title %]</h1>
+niklas DONE templates/design40_webpages/dbupgrade/default_bin_parts.html:<h1>[% '<b>Default Bins Migration !READ CAREFULLY!</b>' | $T8 %]</h1>
+niklas DONE templates/design40_webpages/dbupgrade/erzeugnisnummern.html:<h1>[% 'Double partnumbers' | $T8 %]</h1>
+niklas DONE templates/design40_webpages/letter/load_drafts.html:<h1>[% 'Load letter draft' | $T8 %]</h1>
+niklas DONE templates/design40_webpages/oe/edit_periodic_invoices_config.html:  <h1>[% title %]</h1>
 ```
 
 \* Separates Layout, kann so bestehen bleiben
