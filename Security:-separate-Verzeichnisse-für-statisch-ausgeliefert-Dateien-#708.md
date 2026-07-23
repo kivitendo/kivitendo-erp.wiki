@@ -46,6 +46,7 @@ sed -e 's|^+++ b/js|+++ b/public/js|g' -i 0*
 
 sed -e 's|^--- a/image|--- a/public/image|g' -i 0*
 sed -e 's|^+++ b/image|+++ b/public/image|g' -i 0*;`
+
 alle Commits droppen: git rebase -i HEAD~31
 rebase auf den aktuellen master-Branch
 die Patches wieder anwenden: git am 00*
