@@ -1,4 +1,9 @@
+Ich hab mal Niklas Kommentar zum Updaten hier ins Wiki gestellt
+
+es geht um diesen PR: https://github.com/kivitendo/kivitendo-erp/pull/708
+
 Weshalb das nötig ist
+
 unter config/ liegen sensible Daten.
 Die Konfiguration von Apache für Authentifikationsmechanismen und zusätzliche Einschränkungen der lesbaren Verzeichnisse führt schnell zu Logikfehlen. (Oder- statt Und-Verknüpfungen, etc.)
 
